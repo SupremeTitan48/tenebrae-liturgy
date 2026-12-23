@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic sample in the shape of https://bible.usccb.org/readings.rss
+     (RSS 2.0, one <item> per day, readings as escaped HTML in <description>).
+     The reading texts are placeholders, not Lectionary text. -->
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>USCCB Daily Readings</title>
+    <link>https://bible.usccb.org/bible/readings</link>
+    <language>en</language>
+    <item>
+      <title>Memorial of Saint Martin of Tours, Bishop</title>
+      <link>https://bible.usccb.org/bible/readings/111126.cfm</link>
+      <description>&lt;h4&gt;Reading 1  &lt;a href="https://bible.usccb.org/bible/titus/2?1 "&gt;Titus 2:1-8, 11-14 &lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;
+&lt;p&gt;First line of the first reading,&lt;br&gt;second line &amp;amp; more.&lt;/p&gt;
+&lt;p&gt;A second paragraph &amp;#8220;quoted&amp;#8221;.&lt;/p&gt;
+&lt;/div&gt;
+&lt;h4&gt;Responsorial Psalm  &lt;a href="https://bible.usccb.org/bible/psalms/37?3 "&gt;Psalm&amp;nbsp;37:3-4, 18 and 23, 27 and 29 &lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt; &lt;p&gt;R. &lt;strong&gt;(39a) The refrain line.&lt;/strong&gt;&lt;br&gt;A verse of the psalm.&lt;/p&gt; &lt;/div&gt;
+&lt;h4&gt;Alleluia  &lt;a href="https://bible.usccb.org/bible/john/14?23 "&gt;John 14:23 &lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt; &lt;p&gt;R. Alleluia, alleluia.&lt;/p&gt; &lt;/div&gt;
+&lt;h4&gt;Gospel  &lt;a href="https://bible.usccb.org/bible/luke/17?7 "&gt;Luke 17:7-10 &lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt; &lt;p&gt;The Gospel text, &lt;script&gt;alert(1)&lt;/script&gt;with markup removed.&lt;/p&gt; &lt;/div&gt;
+&lt;ul class="nested"&gt;&lt;li&gt;Readings for the &lt;a href="https://bible.usccb.org/x" class="item" hreflang="en"&gt;Other Mass&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+- - -&lt;br&gt;
+&lt;p&gt;Lectionary for Mass for Use in the Dioceses of the United States, copyright notice.&lt;/p&gt;</description>
+      <pubDate>Wed, 11 Nov 2026 04:30:00 EST</pubDate>
+      <dc:creator>USCCB</dc:creator>
+      <guid isPermaLink="true">https://bible.usccb.org/bible/readings/111126.cfm</guid>
+    </item>
+    <item>
+      <title>Tuesday of the Thirty-second Week in Ordinary Time</title>
+      <link>https://bible.usccb.org/bible/readings/111026.cfm</link>
+      <description><![CDATA[<h4>Reading 1 <a href="https://bible.usccb.org/bible/titus/2?1">Titus 2:1-8</a></h4><div class="poetry"><p>Text.</p></div>]]></description>
+      <pubDate>Tue, 10 Nov 2026 04:30:00 EST</pubDate>
+    </item>
+    <item>
+      <title>An item without a day link is skipped</title>
+      <link>https://bible.usccb.org/bible/readings</link>
+      <description>nothing</description>
+    </item>
+  </channel>
+</rss>

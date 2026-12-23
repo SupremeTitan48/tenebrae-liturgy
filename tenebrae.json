@@ -1,0 +1,37 @@
+{
+  "id": "liturgy",
+  "name": "Liturgy",
+  "version": "1.0.0",
+  "api": 1,
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/SupremeTitan48/tenebrae-liturgy",
+  "description": "The day in the General Roman Calendar: its celebration, season and colour, feast days in the calendar, and the day's Mass readings.",
+  "widget": {
+    "pill": "Pill.qml",
+    "panel": "Panel.qml",
+    "panelWidth": 352,
+    "panelHeight": 363,
+    "service": "Service.qml",
+    "marks": "Marks.qml",
+    "needs": ["network"],
+    "settings": [
+      {"key": "showOrdinaryDays", "type": "boolean", "default": true, "label": "Ordinary days",
+       "help": "Keep the pill out on days without a named celebration"},
+      {"key": "text", "type": "choice", "default": "day", "label": "Ordinary day format",
+       "choices": {"day": "Day of the season", "week": "Week of the season"}},
+      {"key": "showMemorials", "type": "boolean", "default": true, "label": "Name memorials",
+       "help": "Name obligatory memorials of saints on the pill, not only feasts and solemnities"},
+      {"key": "calendar", "type": "choice", "default": "united-states", "label": "Calendar",
+       "choices": {"united-states": "United States", "general": "General Roman Calendar"},
+       "help": "The United States calendar adds its own saints and keeps the Epiphany, the Ascension and Corpus Christi on Sundays"},
+      {"key": "epiphany", "type": "choice", "default": "calendar", "label": "Epiphany",
+       "choices": {"calendar": "As the calendar keeps it", "sunday": "On the Sunday between 2 and 8 January", "day": "On 6 January"}},
+      {"key": "ascension", "type": "choice", "default": "calendar", "label": "Ascension",
+       "choices": {"calendar": "As the calendar keeps it", "sunday": "On the Seventh Sunday of Easter", "day": "On Thursday"}},
+      {"key": "corpusChristi", "type": "choice", "default": "calendar", "label": "Corpus Christi",
+       "choices": {"calendar": "As the calendar keeps it", "sunday": "On the Sunday after Trinity Sunday", "day": "On Thursday"}},
+      {"key": "readings", "type": "boolean", "default": false, "label": "Fetch the day's readings",
+       "help": "Downloads the public USCCB daily readings feed (bible.usccb.org) about once a day; the texts are the USCCB's copyright"}
+    ]
+  }
+}
