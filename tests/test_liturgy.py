@@ -2,10 +2,9 @@
 USCCB readings feed parser, the service, the pill, the panel and the marks.
 
 They run on Tenebrae's QML test harness (Quickshell stand-ins, PySide6), so
-they need a Tenebrae checkout: this folder's own when the widget is bundled
-in Tenebrae (extensions/liturgy), else the one TENEBRAE_SOURCE names.
+they need the Tenebrae checkout that TENEBRAE_SOURCE names (default
+../Tenebrae, next to this repository).
 
-    QT_QPA_PLATFORM=offscreen python tests/test_liturgy.py
     TENEBRAE_SOURCE=~/src/Tenebrae QT_QPA_PLATFORM=offscreen python tests/test_liturgy.py
 
 The calendar is checked against published dates (Easter tables, the USCCB
@@ -24,7 +23,7 @@ import unittest
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[1]
-TENEBRAE = Path(os.environ.get("TENEBRAE_SOURCE") or HERE.parents[1]).expanduser().resolve()
+TENEBRAE = Path(os.environ.get("TENEBRAE_SOURCE") or HERE.parent / "Tenebrae").expanduser().resolve()
 if not (TENEBRAE / "tests" / "qml" / "test_shell.py").is_file():
     sys.exit(f"Tenebrae's test harness is not in {TENEBRAE}; set TENEBRAE_SOURCE to a Tenebrae checkout")
 sys.path.insert(0, str(TENEBRAE / "tests" / "qml"))
@@ -269,7 +268,8 @@ class ServiceAndPillTests(m2.M2Case):
     def test_manifest_is_valid_and_lint_clean(self):
         sys.path.insert(0, str(TENEBRAE / "services" / "configuration"))
         from tenebrae_config import extensions as X
-        data, why = X.read_manifest(HERE)
+        # As installed: under its id, whatever this checkout's folder is called.
+        data, why = X.read_manifest_any(HERE)
         self.assertEqual(why, "")
         widget, why = X.check_widget(HERE, data)
         self.assertEqual(why, "")
