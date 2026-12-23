@@ -134,9 +134,8 @@ user turns it on.
 
 ## Testing
 
-`tests/test_liturgy.py`, on Tenebrae's QML test harness (Tenebrae's
-`scripts/check.sh` runs it while the widget is bundled; in its own repository set
-`TENEBRAE_SOURCE` to a Tenebrae checkout): the manifest passes
+`tests/test_liturgy.py`, on Tenebrae's QML test harness (set `TENEBRAE_SOURCE`
+to a Tenebrae checkout): the manifest passes
 `tenebrae-config extension lint`; Easter dates for known years;
 seasons, weeks and day counts; Proper of Time names and colours; Sunday transfers for
 both calendars; precedence of saints; impeded solemnities; cycles; the pill text;

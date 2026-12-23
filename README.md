@@ -21,7 +21,9 @@ day's readings).
 
 ## Install
 
-Tenebrae 1.0 or newer (extension API 1):
+Tenebrae 1.0 or newer (extension API 1). In Settings › Extensions › Add an
+extension, Liturgy is listed: press **Check**, read what it uses, then **Install
+and turn on**. Or on the command line:
 
 ```sh
 tenebrae-config extension add https://github.com/SupremeTitan48/tenebrae-liturgy --yes --enable
@@ -53,8 +55,9 @@ Epiphany, Ascension and Corpus Christi transfers, and the readings. Update with
 TENEBRAE_SOURCE=~/src/Tenebrae QT_QPA_PLATFORM=offscreen python3 tests/test_liturgy.py
 ```
 
-They need a Tenebrae checkout (its `tests/qml` harness and PySide6). Inside
-Tenebrae's own repository (`extensions/liturgy`) they find it by themselves.
+They need a Tenebrae checkout (its `tests/qml` harness and PySide6): the one
+`TENEBRAE_SOURCE` names, or `../Tenebrae` next to this repository. Check the
+manifest and the code's reach with `tenebrae-config extension lint .`.
 
 ## Licence and credits
 
