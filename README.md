@@ -66,7 +66,7 @@ GPL-3.0-or-later (`LICENSE`).
 - Proper of Saints data from [romcal](https://github.com/romcal/romcal)
   (`@romcal/calendar.general-roman` and `@romcal/calendar.united-states`
   3.0.0-dev.144), MIT, Copyright (c) 2018 Julian Pereira: data only, extracted
-  without running romcal; the notice is in `lib/SanctoraleData.js`. The calendar
+  without running romcal; the licence is in `lib/LICENSE-romcal`. The calendar
   logic was written from the General Norms for the Liturgical Year.
 - Candle, leaf, sunrise and flame outlines from Google's
   [Material Symbols](https://github.com/google/material-design-icons), Apache-2.0

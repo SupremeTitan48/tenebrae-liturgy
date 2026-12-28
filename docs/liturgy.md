@@ -21,7 +21,7 @@ calendar (the current General Roman Calendar of the 1969 Missal):
   Time the leaf stays green, and the panel shows the day's own colour (a dot with
   "Memorial · Red"). Easter's white is drawn in gold, its festal companion,
   because white on the dark glass reads as plain text; Christmas has the holly's
-  green and red (Jackson's choice). The candle, leaf, sun and flame are Material
+  green and red (the maintainer's choice). The candle, leaf, sun and flame are Material
   Symbols outlines as path data (Apache-2.0, `lib/LICENSE-material-symbols`); it has
   no Christian cross and no holly, so those are this widget's own drawings;
 - the day's celebration when it has a name: a solemnity, feast, obligatory memorial,
@@ -147,7 +147,7 @@ the panel content.
 
 Not tested here: the live feed (the cloud test machine cannot reach
 bible.usccb.org), layer-shell input masks and blur on real Hyprland, and the look
-on Jackson's hardware.
+on the maintainer's hardware.
 
 ## Updating the saints' data
 

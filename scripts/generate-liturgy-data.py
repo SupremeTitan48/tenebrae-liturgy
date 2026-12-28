@@ -163,7 +163,7 @@ def render(data: dict) -> str:
 // Celebrations of the Proper of Saints (fixed dates and a few named rules)
 // for the General Roman Calendar and the calendar of the United States.
 // Source data: romcal, https://github.com/romcal/romcal
-// MIT License, Copyright (c) 2018 Julian Pereira. See docs/third-party.md.
+// MIT License, Copyright (c) 2018 Julian Pereira. Full text: lib/LICENSE-romcal.
 .pragma library
 
 var calendars = {body};
